@@ -1,8 +1,8 @@
 {
   "android": {
-    "build": 4,
-    "version": "0.1.0-test.4",
-    "file": "Rave-Test-4.apk",
-    "sha256": "ac1326c403004383ee873d5fb0943dc43e9164ec8ac89eb69b7c12539294a721"
+    "build": 5,
+    "version": "0.1.0-test.5",
+    "file": "Rave-Test-5.apk",
+    "sha256": "1e7edcb1b215de6d5c704bb95ce08749caad18c8e3a91ec2c9ccc5d140fae241"
   }
 }
